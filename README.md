@@ -1,9 +1,9 @@
 # Zero-Shot CLIP vs. ResNet-50 for Tomato Leaf Disease Classification
 
 **Emerging Technology and Artificial Intelligence — HTW**  
-**2026 Case Study**  
-**Author: [Your Name]**  
-**Date: November 2026**
+**Case Study**  
+**Author: Myat Min Thiha**  
+**Date: 30 November 2026**
 
 ## Research Question
 
